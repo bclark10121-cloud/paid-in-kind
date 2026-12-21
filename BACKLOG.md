@@ -14,8 +14,8 @@ Feature numbers such as F16 point at the private feature pool. Piece numbers suc
 
 ## Now
 
-- 0.1.0 is out. BC checks it on his phone (the questions under 0.1 below).
-- Next: 0.2 The map, once BC says the step feels right.
+- 0.1.0 is out. BC checked the step on his phone: "Step feels right" (2026-12-20).
+- Next: 0.2 The map. It needs 2 pictures and 10 models (Meshy in BC's Chrome), then pieces P8 to P13.
 
 ## Asked for by BC, not built yet
 
@@ -355,3 +355,4 @@ Do not cut the painted walls, the map on the play screen or Nudge. BC's record a
 - 2026-12-20: "Yes, recommended", in answer to "Take the recommended picks for N17, or pick each one yourself?". The six picks: the first person step view with no monsters, the toll keep, finds that pay with doors, tools and the bench, the name Paid in Kind, the override rows G5.2, G5.3, E4.1 and G0.17 and one more game in motion.
 - 2026-12-20, look and sound picks pasted from the decision page: APK icon one brass paid. The place the toll keep. The picture of you the hands and the ring. The people in soft clay. Start screen Midday at the top. Skin the counting cloth. Title font Germania One. Art clean toy render. Shelf picture Seen and not yet reached. Start screen music Midnight Tale. Gameplay music Teller of the Tales. Sounds stone and brass. Help waits for you. Phone controls the step pad and Use. Tagline "A stone keep full of locks. Nothing in it bites." Name Paid in Kind. Next area The Wet Wall.
 - 2026-12-20: "Start N17 Paid in Kind." Steps 4 to 6 and the build and release of 0.1, on Opus 5.5.
+- 2026-12-20: "Step feels right", in answer to "Does one step feel right on your phone?". This opens 0.2 The map.
